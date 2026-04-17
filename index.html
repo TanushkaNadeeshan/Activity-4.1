@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVG House and Garden</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 20px;
+      color: #222;
+    }
+
+    h1, h2 {
+      color: #1f4e79;
+    }
+
+    .section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    svg {
+      display: block;
+      margin: 20px auto;
+      border: 2px solid #333;
+      background-color: #ffffff;
+    }
+
+    img {
+      display: block;
+      margin: 15px auto;
+      max-width: 100%;
+      border: 1px solid #aaa;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    code {
+      background: #eee;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>SVG House and Garden</h1>
+
+  <div class="section">
+    <h2>Step 1: SVG Picture</h2>
+    <p>
+      This picture was created using SVG shapes including
+      <code>rect</code>, <code>circle</code>, <code>ellipse</code>,
+      <code>polygon</code>, <code>line</code>, <code>path</code>, and <code>text</code>.
+    </p>
+
+    <svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+      
+      <!-- Sky -->
+      <rect x="0" y="0" width="800" height="300" fill="#87CEEB"></rect>
+
+      <!-- Grass -->
+      <rect x="0" y="300" width="800" height="200" fill="green"></rect>
+
+      <!-- Sun -->
+      <circle cx="680" cy="80" r="50" fill="yellow" stroke="orange" stroke-width="4"></circle>
+
+      <!-- Clouds -->
+      <ellipse cx="120" cy="80" rx="40" ry="25" fill="white"></ellipse>
+      <ellipse cx="160" cy="80" rx="45" ry="30" fill="white"></ellipse>
+      <ellipse cx="200" cy="80" rx="40" ry="25" fill="white"></ellipse>
+
+      <ellipse cx="300" cy="60" rx="35" ry="20" fill="white"></ellipse>
+      <ellipse cx="335" cy="60" rx="40" ry="25" fill="white"></ellipse>
+      <ellipse cx="370" cy="60" rx="35" ry="20" fill="white"></ellipse>
+
+      <!-- House body -->
+      <rect x="250" y="180" width="220" height="170" fill="#a0522d" stroke="black" stroke-width="2"></rect>
+
+      <!-- Roof -->
+      <polygon points="230,180 360,90 490,180" fill="#cd853f" stroke="black" stroke-width="2"></polygon>
+
+      <!-- Door -->
+      <rect x="335" y="260" width="50" height="90" fill="#8b4513" stroke="black" stroke-width="2"></rect>
+      <circle cx="375" cy="305" r="4" fill="black"></circle>
+
+      <!-- Windows grouped -->
+      <g id="windows" fill="#cfefff" stroke="black" stroke-width="2" transform="translate(0,0)">
+        <rect x="280" y="215" width="45" height="45"></rect>
+        <rect x="395" y="215" width="45" height="45"></rect>
+      </g>
+
+      <!-- Chimney -->
+      <rect x="410" y="115" width="25" height="55" fill="#7a3b1f" stroke="black" stroke-width="2"></rect>
+
+      <!-- Tree trunk -->
+      <rect x="100" y="240" width="25" height="90" fill="#8b5a2b"></rect>
+
+      <!-- Tree leaves -->
+      <circle cx="90" cy="220" r="28" fill="forestgreen"></circle>
+      <circle cx="120" cy="205" r="30" fill="forestgreen"></circle>
+      <circle cx="145" cy="225" r="26" fill="forestgreen"></circle>
+
+      <!-- Flowers -->
+      <circle cx="560" cy="360" r="8" fill="red"></circle>
+      <circle cx="580" cy="390" r="8" fill="pink"></circle>
+      <circle cx="610" cy="370" r="8" fill="purple"></circle>
+      <circle cx="640" cy="400" r="8" fill="orange"></circle>
+
+      <!-- Flower stems -->
+      <line x1="560" y1="368" x2="560" y2="390" stroke="darkgreen" stroke-width="3"></line>
+      <line x1="580" y1="398" x2="580" y2="420" stroke="darkgreen" stroke-width="3"></line>
+      <line x1="610" y1="378" x2="610" y2="400" stroke="darkgreen" stroke-width="3"></line>
+      <line x1="640" y1="408" x2="640" y2="430" stroke="darkgreen" stroke-width="3"></line>
+
+      <!-- Path -->
+      <path d="M 360 350 Q 320 390 270 500" fill="none" stroke="#d2b48c" stroke-width="30"></path>
+      <path d="M 360 350 Q 320 390 270 500" fill="none" stroke="#b8860b" stroke-width="3"></path>
+
+      <!-- Fence -->
+      <line x1="500" y1="290" x2="500" y2="350" stroke="#deb887" stroke-width="6"></line>
+      <line x1="525" y1="290" x2="525" y2="350" stroke="#deb887" stroke-width="6"></line>
+      <line x1="550" y1="290" x2="550" y2="350" stroke="#deb887" stroke-width="6"></line>
+      <line x1="575" y1="290" x2="575" y2="350" stroke="#deb887" stroke-width="6"></line>
+      <line x1="490" y1="305" x2="585" y2="305" stroke="#deb887" stroke-width="5"></line>
+      <line x1="490" y1="335" x2="585" y2="335" stroke="#deb887" stroke-width="5"></line>
+
+      <!-- Ground line -->
+      <line x1="0" y1="300" x2="800" y2="300" stroke="darkgreen" stroke-width="3"></line>
+
+      <!-- Text -->
+      <text x="300" y="40" font-size="28" fill="#1f4e79" font-weight="bold">
+        My SVG House and Garden
+      </text>
+
+    </svg>
+  </div>
+
+  <div class="section">
+    <h2>Step 2: SVG Coordinate System</h2>
+    <p>
+      In the SVG image, each shape is positioned using coordinates.
+      For example, the house body uses
+      <code>x="250"</code> and <code>y="180"</code>, which places its top-left corner at that point.
+      The sun uses <code>cx="680"</code> and <code>cy="80"</code>, which sets the centre of the circle.
+      The roof uses polygon points to define its three corners.
+    </p>
+    <p>
+      You can take a screenshot of the SVG image and annotate shapes such as the house, sun, roof, tree, and path
+      to show how the coordinates in the code match the picture.
+    </p>
+
+    <!-- Replace with your own annotated screenshot -->
+    <img src="images/annotated-svg.png" alt="Annotated screenshot of SVG coordinate system">
+  </div>
+
+  <div class="section">
+    <h2>Step 3: Customisation</h2>
+    <p>
+      This picture was customised by using different colours, adding extra objects such as clouds, flowers, a chimney,
+      a fence, and a curved path, and changing the stroke styles and sizes of shapes.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Step 4: Group Element &lt;g&gt;</h2>
+    <p>
+      The two house windows were placed inside a grouped element using <code>&lt;g&gt;</code>.
+      This makes it easier to apply the same styling to both windows at once.
+    </p>
+    <p>
+      In the SVG code, the windows are grouped like this:
+    </p>
+
+    <pre>
+&lt;g id="windows" fill="#cfefff" stroke="black" stroke-width="2"&gt;
+  &lt;rect x="280" y="215" width="45" height="45"&gt;&lt;/rect&gt;
+  &lt;rect x="395" y="215" width="45" height="45"&gt;&lt;/rect&gt;
+&lt;/g&gt;
+    </pre>
+  </div>
+
+  <div class="section">
+    <h2>Step 5: DOM Screenshot</h2>
+    <p>
+      After opening the webpage in the browser, use Developer Tools to inspect the DOM and expand the
+      <code>&lt;svg&gt;</code> element. Take a screenshot showing the SVG code structure and add it below.
+    </p>
+
+    <!-- Replace with your own DOM screenshot -->
+    <img src="images/dom-screenshot.png" alt="Screenshot of SVG DOM in browser developer tools">
+  </div>
+
+</body>
+</html>
